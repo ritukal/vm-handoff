@@ -1,0 +1,48 @@
+{
+  "claims": {
+    "claims": [
+      {
+        "id": "demo-01",
+        "seat": "Demo-A",
+        "status": "handover",
+        "updated": "2025-01-01T00:00:00Z",
+        "checkpoint": "検品済み",
+        "next": "担当を確認",
+        "lease_until": null
+      }
+    ]
+  },
+  "limits": {
+    "seats": {
+      "Demo-A": {
+        "updated_at": "2025-01-01T00:02:00Z",
+        "working": false,
+        "status": "limit",
+        "quota_5h_pct": 0,
+        "quota_week_pct": 10
+      },
+      "Demo-B": {
+        "updated_at": "2025-01-01T00:02:00Z",
+        "working": false,
+        "status": "standby",
+        "quota_5h_pct": 0,
+        "quota_week_pct": 10
+      }
+    }
+  },
+  "observation": {
+    "source": "direct:claims.json",
+    "complete": true,
+    "read_at": "2025-01-01T00:02:00Z",
+    "task_id": "demo-01",
+    "eligible_seat": "Demo-B",
+    "receipt": {
+      "type": "seat_accept",
+      "verified": true,
+      "task_id": "demo-01",
+      "seat": "Demo-B",
+      "at": "2025-01-01T00:03:00Z",
+      "claim_updated": "2025-01-01T00:00:00Z"
+    }
+  }
+}
